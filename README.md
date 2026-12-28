@@ -17,7 +17,7 @@
 - **Minecraft:** 26.4.1+
 - **Loader:** Fabric Loader (`>=0.20.1`)
 - **Dependencies:** Fabric API
-- **Java:** 21+
+- **Java:** 25+
 
 ## Building from Source
 1. Clone this repository.
