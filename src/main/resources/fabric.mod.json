@@ -1,0 +1,33 @@
+{
+	"schemaVersion": 1,
+	"id": "easy_slice_portal_ce",
+	"version": "${version}",
+	"name": "Easy Slice Portal CE",
+	"description": "Unofficial Community Edition port of Easy Slice Portal by dypiduo for newer Minecraft versions.",
+	"authors": [
+		"sinaee"
+	],
+	"contributors": [
+		"dypiduo (Original author)"
+	],
+	"contact": {
+		"sources": "https://github.com/elqxxz/easy-slice-portal-ce"
+	},
+	"license": "MIT",
+	"icon": "assets/easy_slice_portal_ce/icon.png",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+			"com.yourname.sliceportals.SlicePortalsMod"
+		]
+	},
+	"mixins": [
+		"easy_slice_portal_ce.mixins.json"
+	],
+	"depends": {
+		"fabricloader": ">=0.20.1",
+		"minecraft": ">=26.4.1",
+		"java": ">=25",
+		"fabric-api": "*"
+	}
+}
